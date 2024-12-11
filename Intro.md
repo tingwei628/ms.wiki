@@ -3,6 +3,9 @@
 - Fault tolerance
 - 
 
+## Features
+
+- NativeAOT
 
 
 ## References
