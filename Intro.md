@@ -1,12 +1,14 @@
 ## Goals
 - SecondKill
 - Fault tolerance
-- 
 
 ## Features
-
+- SAGA pattern
 - NativeAOT + Docker image
 
+
+## Todos
+- Observability
 
 ## References
 - [Designing a payment system](https://newsletter.pragmaticengineer.com/p/designing-a-payment-system)
