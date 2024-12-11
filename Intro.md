@@ -6,6 +6,8 @@
 - SAGA pattern
 - NativeAOT + Docker image
 
+## Packages
+- Polly
 
 ## Todos
 - Observability
