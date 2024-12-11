@@ -13,6 +13,7 @@
 ## References
 - [Designing a payment system](https://newsletter.pragmaticengineer.com/p/designing-a-payment-system)
 - [API 整合實戰｜多種金流串接應用](https://hiskio.com/en/courses/377)
+- [DNC-DShop](https://github.com/devmentors/DNC-DShop?tab=readme-ov-file#which-repositories-should-i-clone)
 
 ## SecKill References
 - [SecKillSystem](https://github.com/jinshuai86/SecKillSystem)
