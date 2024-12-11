@@ -5,7 +5,7 @@
 
 ## Features
 
-- NativeAOT
+- NativeAOT + Docker image
 
 
 ## References
