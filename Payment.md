@@ -17,3 +17,8 @@ Exactly-once delivery
 Consistency
 Payment security
 ```
+
+```
+Using idempotency keys is crucial in scenarios where network issues, timeouts, or other errors can result in a client making the same API request multiple times. It helps maintain consistency and avoids unintended side effects caused by duplicate requests.
+
+```
