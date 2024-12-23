@@ -29,6 +29,13 @@ It helps maintain consistency and avoids unintended side effects caused by dupli
 ```
 
 ```
+Handle Redirects Properly (for Checkout)
+If you are using Stripe Checkout, ensure that you handle redirects and updates properly.
+Make sure your application is configured to process the result of a successful payment and
+avoid reprocessing the payment when a customer revisits the confirmation page.
+```
+
+```
 Testing in the Stripe Test Environment
 Use the Stripe test environment to simulate different scenarios, including 
 - successful payments
