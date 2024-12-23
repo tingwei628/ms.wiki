@@ -29,6 +29,13 @@ It helps maintain consistency and avoids unintended side effects caused by dupli
 ```
 
 ```
+Webhook Handling
+Implement webhook handlers to listen for events such as payment_intent.succeeded or checkout.session.completed.
+This allows your application to confirm the success of a payment and update the corresponding records.
+```
+
+
+```
 Handle Redirects Properly (for Checkout)
 If you are using Stripe Checkout, ensure that you handle redirects and updates properly.
 Make sure your application is configured to process the result of a successful payment and
