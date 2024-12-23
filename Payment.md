@@ -34,6 +34,12 @@ Implement webhook handlers to listen for events such as payment_intent.succeeded
 This allows your application to confirm the success of a payment and update the corresponding records.
 ```
 
+```
+Transaction Monitoring
+Keep track of the transaction status in your application and ensure that you only proceed with actions (e.g., fulfilling an order)
+when you receive confirmation from Stripe through webhooks that the payment was successful.
+```
+
 
 ```
 Handle Redirects Properly (for Checkout)
