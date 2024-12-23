@@ -11,6 +11,7 @@
 
 ## Databases
 - [Counter Analytics in PostgreSQL: Beyond Simple Data Denormalization](https://www.timescale.com/blog/counter-analytics-in-postgresql-beyond-simple-data-denormalization/)
+- Replication
 
 ## Todos
 - Observability
