@@ -5,6 +5,7 @@
 ## Features
 - SAGA pattern
 - NativeAOT + Docker image
+- gRPC for internal communication
 
 ## Packages
 - Polly
