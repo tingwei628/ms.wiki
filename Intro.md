@@ -6,6 +6,7 @@
 - SAGA pattern
 - NativeAOT + Docker image
 - gRPC for internal communication
+- MassTransit (for SAGA and pub/sub layers)
 
 ## Packages
 - Polly
