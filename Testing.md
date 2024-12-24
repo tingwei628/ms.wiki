@@ -2,6 +2,13 @@
 
 Chaos testing in **payments** and **e-commerce** systems ensures that your applications can handle unexpected failures and maintain a consistent user experience. Using **Chaos Mesh**, you can inject faults and simulate disruptions to test resilience in these scenarios. Below is a list of chaos testing scenarios categorized by typical subsystems in payment and e-commerce platforms:
 
+
+Database availability: How does the application behave if the database becomes temporarily unavailable?
+Payment service latency: What happens if the payment gateway experiences high latency?
+Pod failures: How resilient is the application to unexpected pod failures?
+
+
+
 ---
 
 ### **1. Payment Gateway Scenarios**
@@ -20,6 +27,8 @@ Chaos testing in **payments** and **e-commerce** systems ensures that your appli
 4. **Partial Payment Data Loss**:
    - Simulate partial data corruption or loss during payment processing (e.g., missing customer ID or amount).
    - Expected outcome: Validation and error recovery mechanisms should prevent incomplete transactions.
+
+5. Payment service latency: What happens if the payment gateway experiences high latency?
 
 ---
 
