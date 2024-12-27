@@ -25,6 +25,7 @@
 - [Designing a payment system](https://newsletter.pragmaticengineer.com/p/designing-a-payment-system)
 - [API 整合實戰｜多種金流串接應用](https://hiskio.com/en/courses/377)
 - [DNC-DShop](https://github.com/devmentors/DNC-DShop?tab=readme-ov-file#which-repositories-should-i-clone)
+- [sponge_examples/eshop](https://github.com/go-dev-frame/sponge_examples/tree/main/_14_eshop)
 
 ## SecKill References
 - [SecKillSystem](https://github.com/jinshuai86/SecKillSystem)
