@@ -22,6 +22,7 @@
 [A checklist while preparing test cases for a payment gateway](https://stripe.com/resources/more/payment-gateway-testing-a-how-to-guide-for-businesses#a-checklist-while-preparing-test-cases-for-a-payment-gateway)
 
 ## References
+- [microservices-demo@GoogleCloudPlatform](https://github.com/GoogleCloudPlatform/microservices-demo)
 - [Designing a payment system](https://newsletter.pragmaticengineer.com/p/designing-a-payment-system)
 - [API 整合實戰｜多種金流串接應用](https://hiskio.com/en/courses/377)
 - [DNC-DShop](https://github.com/devmentors/DNC-DShop?tab=readme-ov-file#which-repositories-should-i-clone)
