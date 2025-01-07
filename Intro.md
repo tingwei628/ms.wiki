@@ -9,6 +9,7 @@
 - MassTransit (for SAGA and pub/sub layers)
 - Stripe (sandbox only)
 
+
 ## Packages
 - Polly
 
@@ -17,7 +18,8 @@
 - Replication
 
 ## Todos
-- Observability
+- Observability (Distributed Tracing with OpenTelemetry)
+
 
 ## Testing
 [A checklist while preparing test cases for a payment gateway](https://stripe.com/resources/more/payment-gateway-testing-a-how-to-guide-for-businesses#a-checklist-while-preparing-test-cases-for-a-payment-gateway)
