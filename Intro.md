@@ -7,6 +7,9 @@
 - NativeAOT + Docker image
 - gRPC for internal communication
 - MassTransit (for SAGA and pub/sub layers)
+- Stripe (sandbox only)
+
+
 
 ## Packages
 - Polly
