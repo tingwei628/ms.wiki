@@ -9,8 +9,6 @@
 - MassTransit (for SAGA and pub/sub layers)
 - Stripe (sandbox only)
 
-
-
 ## Packages
 - Polly
 
