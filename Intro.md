@@ -27,9 +27,10 @@
 ## References
 - [microservices-demo@GoogleCloudPlatform](https://github.com/GoogleCloudPlatform/microservices-demo)
 - [Designing a payment system](https://newsletter.pragmaticengineer.com/p/designing-a-payment-system)
-- [API 整合實戰｜多種金流串接應用](https://hiskio.com/en/courses/377)
 - [DNC-DShop](https://github.com/devmentors/DNC-DShop?tab=readme-ov-file#which-repositories-should-i-clone)
 - [sponge_examples/eshop](https://github.com/go-dev-frame/sponge_examples/tree/main/_14_eshop)
+- [[學習筆記] 初探 Stripe：第三方金流串接](https://hackmd.io/@Heidi-Liu/stripe-payment)
+- [Stripe 串接](https://easonwang.gitbook.io/web_advance/jin-liu-chuan-jie/stripe-chuan-jie)
 
 ## SecKill References
 - [SecKillSystem](https://github.com/jinshuai86/SecKillSystem)
