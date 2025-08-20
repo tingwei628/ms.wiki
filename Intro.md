@@ -35,3 +35,4 @@
 
 ## SecKill References
 - [How-to-design-a-spike-system](https://github.com/resumejob/How-to-design-a-spike-system)
+- [e-commerce](https://github.com/ShihTingJustin/e-commerce)
